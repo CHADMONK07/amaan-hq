@@ -14,7 +14,6 @@ AMAAN'S HQ is a one-page, responsive portfolio that presents the owner's interes
 - A Project Lab featuring the Arduino Solar Tracker project.
 - A Learning Journey dashboard.
 - A Hybrid Zone for strength, endurance and training milestones.
-- A filterable Hall of Fame.
 - A working contact form that validates submissions and stores them in SQLite.
 
 ## Files
